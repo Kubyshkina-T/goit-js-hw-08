@@ -81,7 +81,7 @@ function createMarkup(arr) {
 }
 
 function handleClick(event) {
-  if (event.target === event.currentTarget) {
+  if (event.target.nodeName !== 'IMG') {
     return;
   }
   event.preventDefault();
